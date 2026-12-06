@@ -12,3 +12,4 @@ alembic
 pytest
 httpx
 requests
+email-validator
