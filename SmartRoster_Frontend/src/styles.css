@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
+*{box-sizing:border-box}body{margin:0;background:#f5f7fb;color:#202b42;font-family:'DM Sans',sans-serif}header{height:72px;background:#fff;border-bottom:1px solid #e8edf4;display:flex;align-items:center;gap:12px;padding:0 5.5%}.logo{background:#293f87;color:#fff;border-radius:11px;padding:11px;font-weight:800}header b{font:800 17px Manrope}header small{display:block;color:#8993a5;font-size:11px}.api{margin-left:auto;color:#18845a;font-size:12px}main{max-width:1400px;margin:auto;padding:40px 5.5% 70px}.heading label{color:#5269ad;font-size:10px;font-weight:700;letter-spacing:1.5px}.heading h1{font:800 30px Manrope;margin:8px 0}.heading p,.panelhead p{color:#8993a5;font-size:12px;margin:5px 0 22px}.controls,.panel{background:white;border:1px solid #e8edf4;border-radius:14px;padding:20px;margin-bottom:18px}.controls{display:flex;align-items:end;gap:14px}.controls>div{display:grid;gap:7px;width:190px}.controls label{font-size:11px;color:#6d7890;font-weight:600}.controls select,.controls input{height:41px;border:1px solid #dfe5ef;border-radius:8px;padding:0 10px;background:white}.controls button{height:41px;border:0;border-radius:8px;background:#293f87;color:white;font-weight:700;padding:0 20px;cursor:pointer}.controls button:disabled{opacity:.6}.error{background:#fff0f0;color:#a33a3a;padding:14px;border-radius:8px;margin-bottom:18px;overflow-wrap:anywhere}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:14px}.stats article{background:white;border:1px solid #e8edf4;border-radius:12px;padding:17px}.stats small{display:block;color:#8993a5;font-size:10px;margin-bottom:6px}.stats strong{font:700 16px Manrope}.saved{background:#edf8f2;color:#16764f;padding:11px 14px;border-radius:8px;font-size:11px}.panelhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.panelhead h2,.empty-state h2{font:700 17px Manrope;margin:0}.panelhead p{margin:5px 0 0}.panelhead>b{background:#f0f2fa;color:#5369a7;border-radius:7px;padding:8px;font-size:11px}.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid #edf0f5;border-left:1px solid #edf0f5}.weekday{text-align:center;background:#fafbfe;padding:11px;color:#7e899c;font-size:10px;font-weight:700;border-right:1px solid #edf0f5;border-bottom:1px solid #edf0f5}.day{min-height:112px;padding:8px;border-right:1px solid #edf0f5;border-bottom:1px solid #edf0f5;min-width:0}.day.empty{background:#fafbfc}.day>b{font-size:11px}.day .count{display:block;color:#5269ad;font-size:9px;margin:5px 0}.chip{display:flex;justify-content:space-between;gap:3px;background:#f1f4fc;border-left:2px solid #6178bd;padding:4px;margin:4px 0;border-radius:3px;font-size:8px;color:#44557f}.chip strong,.chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.none{display:block;color:#c0c6d0;font-size:9px;margin-top:13px}table{width:100%;border-collapse:collapse;font-size:11px;text-align:left}th,td{padding:12px;border-bottom:1px solid #edf0f5;white-space:nowrap}th{background:#fafbfe;color:#8993a5;font-size:10px}.tablewrap{overflow-x:auto}.empty-state{min-height:250px;background:white;border:1px dashed #d8dfeb;border-radius:14px;display:grid;place-content:center;text-align:center;color:#8993a5}.empty-state div{font-size:30px;color:#5269ad}.empty-state h2{color:#27334b}.empty-state p{font-size:12px}@media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.day{min-height:80px;padding:5px}}@media(max-width:560px){main{padding:25px 4%}.controls{flex-wrap:wrap}.controls>div{flex:1;min-width:120px}.controls button{width:100%}.panel{padding:10px}.day{min-height:65px}.chip span{display:none}}
+
+.group-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 16px;
+  margin: 14px 0;
+}
+
+.group-card > summary,
+.employee-card > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.pod-lead {
+  background: #f1f5f9;
+  padding: 14px;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.pod-lead h3 {
+  margin: 6px 0;
+}
+
+.employee-card {
+  border-top: 1px solid #e2e8f0;
+  padding: 14px 0;
+}
+
+.employee-card summary div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.lead-badge {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+}
